@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "h6i7F8Ty/NcwgGa/OFoNiN/n8i5oc2hXSQbl6sTL8IX/H1a2vSyzlBztM46RDu6IEyLvNN8V0bst8QMQvcAonQ==",
+  "dgSpecHash": "WOGagEnJ1RZ+i1wNHGpKpU0+/NePwtUQVjFQy8XkH3VMjErbeHCbK2SEmqGRssK1bOisLVHwoVzlDWxyxYXWSw==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Zainon\\source\\Repos\\APiUsers\\APiUsers.csproj",
+  "projectFilePath": "D:\\Desktop\\Bakend\\APiUsers\\APiUsers.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Zainon\\.nuget\\packages\\humanizer.core\\2.8.26\\humanizer.core.2.8.26.nupkg.sha512",
     "C:\\Users\\Zainon\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\6.0.0\\microsoft.aspnetcore.authentication.jwtbearer.6.0.0.nupkg.sha512",

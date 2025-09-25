@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Zainon\\source\\Repos\\APiUsers\\APiUsers.csproj": {}
+    "D:\\Desktop\\Bakend\\APiUsers\\APiUsers.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Zainon\\source\\Repos\\APiUsers\\APiUsers.csproj": {
+    "D:\\Desktop\\Bakend\\APiUsers\\APiUsers.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Zainon\\source\\Repos\\APiUsers\\APiUsers.csproj",
+        "projectUniqueName": "D:\\Desktop\\Bakend\\APiUsers\\APiUsers.csproj",
         "projectName": "APiUsers",
-        "projectPath": "C:\\Users\\Zainon\\source\\Repos\\APiUsers\\APiUsers.csproj",
+        "projectPath": "D:\\Desktop\\Bakend\\APiUsers\\APiUsers.csproj",
         "packagesPath": "C:\\Users\\Zainon\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Zainon\\source\\Repos\\APiUsers\\obj\\",
+        "outputPath": "D:\\Desktop\\Bakend\\APiUsers\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
